@@ -1,4 +1,6 @@
-<h2><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">Artificial Intelligence Tools 2024</a></h2>
+<h1>AI Directory 2024 ‐ The top AI tools and projects Reviewed</h1>
+
+<a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">Artificial Intelligence Tools 2024</a>
 
 <h3>Top Open Source AI Projects</h3>
 
