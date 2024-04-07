@@ -1,4 +1,7 @@
-<h1><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">AI Directory 2024 Artificial Intelligence Tools Reviewed</a></h1>
+<h1><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">🤖 rzAI WIKI 2024 Directory</a></h1> 
+
+<h2><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">Top Artificial Intelligence Tools and projects Reviewed
+</a></h2>
 
 <h3>Top Open Source AI Projects</h3>
 
@@ -11,7 +14,15 @@
 
 <li><b><a href="https://github.com/ollama/ollama">Ollama</a></b> - Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code.⭐⭐⭐ </li><br/>
 
-<li><b><a href="https://github.com/OpenDevin/OpenDevin">Open Devin</a></b> - Open Devin, is the #1 trending on github open-source project which is aiming to replicate Devin, an autonomous AI software engineer who is capable of executing complex engineering tasks and collaborating actively with users on software development projects. This project aspires to replicate, enhance, and innovate upon Devin through the power of the open-source community.⭐⭐</li><br/>
+<li><b><a href="https://github.com/OpenDevin/OpenDevin">Open Devin</a></b> - Open Devin, is the #1 trending on github open-source project which is aiming to replicate Devin, an autonomous AI software engineer who is capable of executing complex engineering tasks and collaborating actively with users on software development projects. This project aspires to replicate, enhance, and innovate upon Devin through the power of the open-source community.⭐⭐⭐⭐⭐ <a href='https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9'>Deployed & Reviewed</a>
+<br/>
+
+<div align="left"><br/>  
+<img src="https://img.shields.io/github/stars/opendevin/opendevin?style=for-the-badge" alt="Stargazers" /> 
+<img src="https://img.shields.io/github/contributors/opendevin/opendevin?style=for-the-badge" alt="Contributors" />
+<img src="https://img.shields.io/github/forks/opendevin/opendevin?style=for-the-badge" alt="Forks" /> 
+</div>
+</li><br/>
 
 <li><b><a href="https://github.com/stitionai/devika">Devika</a></b> - Devika (an equivalent to OpenDevin) is an Agent'ic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI.⭐⭐</li><br/>
 
