@@ -1,6 +1,4 @@
-<h2><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">🤖 rzAI WIKI 2024 ‐ Top AI tools and projects Reviewed</a></h2>
-
-<h3>Top Open Source AI Projects</h3>
+<h1>The Top Open Source AI Projects 2024 - Deployed and Reviewed</h1>
 
 <b>These open source projects are valuable additions to the growing landscape of tools and applications leveraging Large Language Models (LLMs). Join me and Explore their potential impact on AI development and programming practices, you will enjoy embracing the possibilities these event horizon technologies offer</b>
 <p>
