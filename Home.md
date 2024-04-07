@@ -9,30 +9,56 @@
 <b>These open source projects are valuable additions</b> to the growing landscape of tools and applications leveraging Large Language Models and the software infrastructure built ontop of the models. Join me and Explore their potential impact on AI development and programming practices. <b>Enjoy embracing the possibilities</b> these event horizon technologies offer both on the personal and corporate levels.
 <p>
 
-<h4><a href="https://github.com/OpenInterpreter/open-interpreter">Open Interpreter</a> ⭐⭐⭐⭐⭐ </h4>
-Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter'> Deployed & Reviewed Watch the complete Demo 💻 </a> 
-<br/>
+### [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) ⭐⭐⭐⭐⭐
+<div align="left"> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Stargazers" /> <img src="https://img.shields.io/github/contributors/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Contributors" /> <img src="https://img.shields.io/github/forks/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Forks" /></div>
 
-<h4><a href="https://github.com/joaomdmoura/crewAI">CrewAI</a> ⭐⭐⭐⭐⭐</h4> 
-CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/'>Deployed & Reviewed</a> <br/>
+Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio. [Demo 💻 Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter)
 
-<h4><a href="https://github.com/ollama/ollama">Ollama</a> ⭐⭐⭐⭐⭐</h4> 
-Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code. <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/'>Deployed & Reviewed</a> <br/>
+### [CrewAI](https://github.com/joaomdmoura/crewAI) ⭐⭐⭐⭐⭐
+![](https://img.shields.io/github/stars/joaomdmoura/crewAI?style=for-the-badge) ![](https://img.shields.io/github/contributors/joaomdmoura/crewAI?style=for-the-badge) ![](https://img.shields.io/github/forks/joaomdmoura/crewAI?style=for-the-badge)<br/>
+CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks. and is my most used layer 2 infrastructure of software developed on top of LLMs. fully supports all the LLM API's with V1 and API endpoint fully flexible and written in python [Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/)
 
-<h4><a href="https://github.com/OpenDevin/OpenDevin">Open Devin</a> ⭐⭐⭐⭐</h4>  
-Open Devin, achieved on April the #1 trending on github open-source project which is aiming to replicate Devin, an autonomous AI software engineer who is capable of executing complex engineering tasks and collaborating actively with users on software development projects. This project aspires to replicate, enhance, and innovate upon Devin through the power of the open-source community.<a href='https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9'>💻 Watch Deployed & Reviewed</a><br/>
+### [Ollama](https://github.com/ollama/ollama) ⭐⭐⭐⭐⭐
+![](https://img.shields.io/github/stars/ollama/ollama?style=for-the-badge) ![](https://img.shields.io/github/contributors/ollama/ollama?style=for-the-badge) ![](https://img.shields.io/github/forks/ollama/ollama?style=for-the-badge)<br/>
+Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code. [Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/)
 
-<h4><a href="https://github.com/stitionai/devika">Devika</a> ⭐⭐⭐</h4>  Devika (an equivalent to OpenDevin) is an Agent'ic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI. <br/>
+### [GTP-Engineer](https://github.com/gpt-engineer-org/gpt-engineer) ⭐⭐⭐⭐⭐
+![](https://img.shields.io/github/stars/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/contributors/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/forks/gpt-engineer-org/gpt-engineer?style=for-the-badge)<br/>
+GTP-Engineer lets you specify what you want it to build, the AI asks for clarification, and then builds it. This is one of the most capable AI code developers for 2024, I've personally contributed and in collaboration with the GPT Engineer's dedicated team and will continue improving this one of a kind outstanding project.
 
-<h4><a href="https://github.com/Pythagora-io/pythagora">GTP Pilot</a> ⭐⭐</h4>  GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues  <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/'>Deployed</a> <br/>
 
-<h4><a href="https://github.com/deepseek-ai/DeepSeek-Coder">DeepSeek Coder</a> ⭐⭐</h4>  DeepSeek Coder is composed of code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.  <br/>
-    
-<h4><a href="https://github.com/databricks/databricks-sdk-py">Databricks</a> ⭐⭐</h4> DBRX is a mixture-of-experts (MoE) large language model trained from scratch by databricks  <br/>
+### [Open Devin](https://github.com/OpenDevin/OpenDevin) ⭐⭐⭐⭐
+![](https://img.shields.io/github/stars/opendevin/opendevin?style=for-the-badge) ![](https://img.shields.io/github/contributors/opendevin/opendevin?style=for-the-badge) ![](https://img.shields.io/github/forks/opendevin/opendevin?style=for-the-badge)<br/>
+Open Devin is an open-source project aiming to replicate Devin, an autonomous AI software engineer capable of executing complex engineering tasks and collaborating actively with users on software development projects. [Watch Open Devin Deployed & Reviewed]
 
-<h4><a href="https://github.com/microsoft/autogen">AutoGen Studio</a> ⭐⭐</h4>  AutoGen is a framework for developing LLM applications using multiple agents that converse to solve tasks. AutoGen agents are customizable, conversable, and allow human participation <br/>
+### Open Devin Demo 
 
-<h4><a href="https://github.com/gpt-engineer-org/gpt-engineer">GTP-Engineer</a> ⭐⭐</h4> GTP-Engineer lets you specify what you want it to build, the AI asks for clarification, and then builds it <br/>
+[Project Demo Video](https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9)
+
+
+### [AutoGen Studio](https://github.com/microsoft/autogen) ⭐⭐⭐
+![](https://img.shields.io/github/stars/microsoft/autogen?style=for-the-badge) ![](https://img.shields.io/github/contributors/microsoft/autogen?style=for-the-badge) ![](https://img.shields.io/github/forks/microsoft/autogen?style=for-the-badge)<br/>
+AutoGen is a framework for developing LLM applications using multiple agents that converse to solve tasks. AutoGen agents are customizable, conversable, and allow human participation.
+
+### [Devika](https://github.com/stitionai/devika) ⭐⭐⭐
+![](https://img.shields.io/github/stars/stitionai/devika?style=for-the-badge) ![](https://img.shields.io/github/contributors/stitionai/devika?style=for-the-badge) ![](https://img.shields.io/github/forks/stitionai/devika?style=for-the-badge)<br/>
+Devika is an Agent'ic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI.
+
+### [GPT Pilot](https://github.com/Pythagora-io/pythagora) ⭐⭐
+![](https://img.shields.io/github/stars/Pythagora-io/pythagora?style=for-the-badge) ![](https://img.shields.io/github/contributors/Pythagora-io/pythagora?style=for-the-badge) ![](https://img.shields.io/github/forks/Pythagora-io/pythagora?style=for-the-badge)<br/>
+GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues. [Deployed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/)
+
+### [DeepSeek Coder](https://github.com/deepseek-ai/DeepSeek-Coder) ⭐⭐
+![](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-Coder?style=for-the-badge) ![](https://img.shields.io/github/contributors/deepseek-ai/DeepSeek-Coder?style=for-the-badge)![](https://img.shields.io/github/forks/deepseek-ai/DeepSeek-Coder?style=for-the-badge)<br/>
+DeepSeek Coder is composed of code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.
+
+### [Databricks](https://github.com/databricks/databricks-sdk-py) ⭐⭐ 
+![](https://img.shields.io/github/stars/databricks/databricks-sdk-py?style=for-the-badge) ![](https://img.shields.io/github/contributors/databricks/databricks-sdk-py?style=for-the-badge)![](https://img.shields.io/github/forks/databricks/databricks-sdk-py?style=for-the-badge)<br/>
+DBRX is a mixture-of-experts (MoE) large language model trained from scratch by Databricks.
+
+
+
+
      
 </p>    
 
