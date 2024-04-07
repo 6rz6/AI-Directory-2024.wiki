@@ -1,6 +1,8 @@
-<h2><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2023-🤖-rzAI/">Artificial Intelligence Tools</a></h2>
+<br><h2>Top AI and LLM Projects 2023</h2><br/>
 
-<br><h3>Top AI and LLM Projects 2023</h3><br/>
+<h3><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2023-🤖-rzAI/">Artificial Intelligence Tools</a></h3><br/>
+
+
 
 
 *      <a href="https://platform.openai.com/playground">OpenAI Playground</a> - GPT-3 / GPT 3.5 / GPT-4 including 4 interaction modes ⭐⭐⭐⭐⭐<br/>
