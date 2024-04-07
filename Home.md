@@ -9,7 +9,7 @@
 <b>These open source projects are valuable additions</b> to the growing landscape of tools and applications leveraging Large Language Models and the software infrastructure built ontop of the models. Join me and Explore their potential impact on AI development and programming practices. <b>Enjoy embracing the possibilities</b> these event horizon technologies offer both on the personal and corporate levels.
 <p>
 
-### [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) - ⭐⭐⭐⭐⭐
+### [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter)⭐⭐⭐⭐⭐
 <div align="left"> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Stargazers" /> <img src="https://img.shields.io/github/contributors/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Contributors" /> <img src="https://img.shields.io/github/forks/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Forks" /></div>
 
 Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio. [Demo 💻 Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter)
@@ -49,12 +49,12 @@ Devika is an Agent'ic AI Software Engineer that understands high-level human ins
 GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues. [Deployed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/)
 
 ### [DeepSeek Coder](https://github.com/deepseek-ai/DeepSeek-Coder) ⭐⭐
-![](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-Coder?style=for-the-badge) ![](https://img.shields.io/github/contributors/deepseek-ai/DeepSeek-Coder?style=for-the-badge)![](https://img.shields.io/github/forks/deepseek-ai/DeepSeek-Coder?style=for-the-badge)<br/>
+![](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-Coder?style=for-the-badge) ![](https://img.shields.io/github/contributors/deepseek-ai/DeepSeek-Coder?style=for-the-badge) ![](https://img.shields.io/github/forks/deepseek-ai/DeepSeek-Coder?style=for-the-badge)<br/>
 DeepSeek Coder is composed of code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.
 
 ### [Databricks](https://github.com/databricks/databricks-sdk-py) ⭐⭐ 
-![](https://img.shields.io/github/stars/databricks/databricks-sdk-py?style=for-the-badge) ![](https://img.shields.io/github/contributors/databricks/databricks-sdk-py?style=for-the-badge)![](https://img.shields.io/github/forks/databricks/databricks-sdk-py?style=for-the-badge)<br/>
-DBRX is a mixture-of-experts (MoE) large language model trained from scratch by Databricks.
+![](https://img.shields.io/github/stars/databricks/databricks-sdk-py?style=for-the-badge) ![](https://img.shields.io/github/contributors/databricks/databricks-sdk-py?style=for-the-badge) ![](https://img.shields.io/github/forks/databricks/databricks-sdk-py?style=for-the-badge)<br/>
+DBRX is a mixture-of-experts (MoE) large language model trained from scratch by [DataBricks HuggingFace Space](https://huggingface.co/spaces/databricks/dbrx-instruct).
 
 
 
