@@ -5,11 +5,11 @@
 <b>These open source projects are valuable additions to the growing landscape of tools and applications leveraging Large Language Models (LLMs). Join me and Explore their potential impact on AI development and programming practices, you will enjoy embracing the possibilities these event horizon technologies offer</b>
 <p>
 <ul>
-<li><b><a href="https://github.com/OpenInterpreter/open-interpreter">Open Interpreter</a></b> - Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively ⭐⭐⭐</li><br/>
+<li><b><a href="https://github.com/OpenInterpreter/open-interpreter">Open Interpreter</a></b> - Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively ⭐⭐⭐ </li><br/>
 
-<li><b><a href="https://github.com/joaomdmoura/crewAI">CrewAI</a></b> - CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks⭐⭐⭐</li><br/>
+<li><b><a href="https://github.com/joaomdmoura/crewAI">CrewAI</a></b> - CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks⭐⭐⭐ </li><br/>
 
-<li><b><a href="https://github.com/ollama/ollama">Ollama</a></b> - Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code.⭐⭐⭐</li><br/>
+<li><b><a href="https://github.com/ollama/ollama">Ollama</a></b> - Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code.⭐⭐⭐ </li><br/>
 
 <li><b><a href="https://github.com/OpenDevin/OpenDevin">Open Devin</a></b> - Open Devin, is the #1 trending on github open-source project which is aiming to replicate Devin, an autonomous AI software engineer who is capable of executing complex engineering tasks and collaborating actively with users on software development projects. This project aspires to replicate, enhance, and innovate upon Devin through the power of the open-source community.⭐⭐</li><br/>
 
