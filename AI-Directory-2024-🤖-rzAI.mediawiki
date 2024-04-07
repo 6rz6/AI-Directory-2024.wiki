@@ -11,7 +11,12 @@
 
 <li><b><a href="https://github.com/ollama/ollama">Ollama</a></b> - Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code.⭐⭐⭐</li><br/>
 
-<li><b><a href="https://github.com/stitionai/devika">Devika</a></b> - Devika is an Agentic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI.⭐⭐</li><br/>
+<li><b><a href="https://github.com/OpenDevin/OpenDevin">Open Devin</a></b> - Open Devin, is the #1 trending on github open-source project which is aiming to replicate Devin, an autonomous AI software engineer who is capable of executing complex engineering tasks and collaborating actively with users on software development projects. This project aspires to replicate, enhance, and innovate upon Devin through the power of the open-source community.⭐⭐</li><br/>
+
+<li><b><a href="https://github.com/stitionai/devika">Devika</a></b> - Devika (an equivalent to OpenDevin is an Agent'ic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI.⭐⭐</li><br/>
+
+
+
 
 <li><b><a href="https://github.com/Pythagora-io/pythagora">GTP Pilot</a></b> -  GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues⭐⭐</li><br/>
 
