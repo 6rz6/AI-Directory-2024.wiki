@@ -1,19 +1,32 @@
 <h1>The Top Open Source AI Projects 2024 - Deployed and Reviewed</h1>
 
-<b>These open source projects are valuable additions to the growing landscape of tools and applications leveraging Large Language Models (LLMs). Join me and Explore their potential impact on AI development and programming practices, you will enjoy embracing the possibilities these event horizon technologies offer</b>
+<b>These open source projects are valuable additions</b> to the growing landscape of tools and applications leveraging Large Language Models and the software infrastructure built ontop of the models. Join me and Explore their potential impact on AI development and programming practices. <b>Enjoy embracing the possibilities</b> these event horizon technologies offer both on the personal and corporate levels.
 <p>
 <ul>
-<li><b><a href="https://github.com/OpenInterpreter/open-interpreter">Open Interpreter</a></b> - Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio ⭐⭐⭐⭐⭐</li><br/>
+<li><b><a href="https://github.com/OpenInterpreter/open-interpreter">Open Interpreter</a></b> - Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio ⭐⭐⭐⭐⭐ <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/'>💻 Watch Open Interpreter Deployed & Reviewed</a><br/>
 
-<li><b><a href="https://github.com/joaomdmoura/crewAI">CrewAI</a></b> - CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks⭐⭐⭐ </li><br/>
+<br/>
+<div align="left">
+<img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Stargazers" /> <img src="https://img.shields.io/github/contributors/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Contributors" /> <img src="https://img.shields.io/github/forks/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Forks" /></div>
+</li><br/>
 
-<li><b><a href="https://github.com/ollama/ollama">Ollama</a></b> - Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code.⭐⭐⭐ </li><br/>
+<li><b><a href="https://github.com/joaomdmoura/crewAI">CrewAI</a></b> - CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks⭐⭐⭐⭐⭐ <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/'>Deployed & Reviewed</a></li><br/>
 
-<li><b><a href="https://github.com/OpenDevin/OpenDevin">Open Devin</a></b> - Open Devin, is the #1 trending on github open-source project which is aiming to replicate Devin, an autonomous AI software engineer who is capable of executing complex engineering tasks and collaborating actively with users on software development projects. This project aspires to replicate, enhance, and innovate upon Devin through the power of the open-source community.⭐⭐</li><br/>
+<li><b><a href="https://github.com/ollama/ollama">Ollama</a></b> - Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code.⭐⭐⭐⭐⭐ <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/'>Deployed & Reviewed</a></li><br/>
+
+<li><b><a href="https://github.com/OpenDevin/OpenDevin">Open Devin</a></b> - Open Devin, is the #1 trending on github open-source project which is aiming to replicate Devin, an autonomous AI software engineer who is capable of executing complex engineering tasks and collaborating actively with users on software development projects. This project aspires to replicate, enhance, and innovate upon Devin through the power of the open-source community.⭐⭐⭐⭐ <a href='https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9'>Deployed & Reviewed</a>
+<div align="left"><img src="https://img.shields.io/github/stars/opendevin/opendevin?style=for-the-badge" alt="Stargazers" /></div>
+</li><br/>
+
+### Open Devin Demo 
+
+
+[Project Demo Video](https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9)
+
 
 <li><b><a href="https://github.com/stitionai/devika">Devika</a></b> - Devika (an equivalent to OpenDevin) is an Agent'ic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI.⭐⭐</li><br/>
 
-<li><b><a href="https://github.com/Pythagora-io/pythagora">GTP Pilot</a></b> -  GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues⭐⭐</li><br/>
+<li><b><a href="https://github.com/Pythagora-io/pythagora">GTP Pilot</a></b> - GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues ⭐⭐ <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/'>Deployed</a></li><br/>
 
 <li><b><a href="https://github.com/deepseek-ai/DeepSeek-Coder">DeepSeek Coder</a></b> - DeepSeek Coder is composed of code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.⭐⭐</li><br/>
     
