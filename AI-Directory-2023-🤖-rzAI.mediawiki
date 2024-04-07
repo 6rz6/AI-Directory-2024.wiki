@@ -1,10 +1,7 @@
 <br><h2>Top AI and LLM Projects 2023</h2><br/>
 
-<h3><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2023-🤖-rzAI/">Artificial Intelligence Tools</a></h3><br/>
-
-
-
-
+<h3><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2023-🤖-rzAI/">Artificial Intelligence Tools</a></h3>
+ 
 *      <a href="https://platform.openai.com/playground">OpenAI Playground</a> - GPT-3 / GPT 3.5 / GPT-4 including 4 interaction modes ⭐⭐⭐⭐⭐<br/>
 
 *      <a href="https://chat.openai.com/">ChatGPT</a> - OpenAI GPT 3.5 / GPT 4 Chatbot ⭐⭐⭐⭐<br/>
@@ -52,6 +49,8 @@
 *     <a href="https://aianything.netlify.app/">AI Anything</a> - Create Chatbots <br/>
 
 *     <a href="https://kajiwoto.com/">Kajiwoto</a>, <a href="https://docs.miku.gg/">Miku</a> / <a href="https://discord.gg/3XPdpUdGgV">Discord</a> or <a href="https://agnai.chat/">Agnai</a> - AI Builders <br><br>
+  
+
 
 <h3>Top AI Open Source Projects 2023</h3><br>
 
