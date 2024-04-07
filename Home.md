@@ -14,6 +14,8 @@
 
 Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio. [Demo 💻 Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter)
 
+
+
 ### [CrewAI](https://github.com/joaomdmoura/crewAI) ⭐⭐⭐⭐⭐
 ![](https://img.shields.io/github/stars/joaomdmoura/crewAI?style=for-the-badge) ![](https://img.shields.io/github/contributors/joaomdmoura/crewAI?style=for-the-badge) ![](https://img.shields.io/github/forks/joaomdmoura/crewAI?style=for-the-badge)<br/>
 CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks. and is my most used layer 2 infrastructure of software developed on top of LLMs. fully supports all the LLM API's with V1 and API endpoint fully flexible and written in python [Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/)
@@ -44,6 +46,7 @@ AutoGen is a framework for developing LLM applications using multiple agents tha
 ![](https://img.shields.io/github/stars/stitionai/devika?style=for-the-badge) ![](https://img.shields.io/github/contributors/stitionai/devika?style=for-the-badge) ![](https://img.shields.io/github/forks/stitionai/devika?style=for-the-badge)<br/>
 Devika is an Agent'ic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI.
 
+
 ### [GPT Pilot](https://github.com/Pythagora-io/pythagora) ⭐⭐
 ![](https://img.shields.io/github/stars/Pythagora-io/pythagora?style=for-the-badge) ![](https://img.shields.io/github/contributors/Pythagora-io/pythagora?style=for-the-badge) ![](https://img.shields.io/github/forks/Pythagora-io/pythagora?style=for-the-badge)<br/>
 GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues. [Deployed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/)
@@ -55,17 +58,21 @@ DeepSeek Coder is composed of code language models trained for coding capabiliti
 ### [Databricks](https://github.com/databricks/databricks-sdk-py) ⭐⭐ 
 ![](https://img.shields.io/github/stars/databricks/databricks-sdk-py?style=for-the-badge) ![](https://img.shields.io/github/contributors/databricks/databricks-sdk-py?style=for-the-badge) ![](https://img.shields.io/github/forks/databricks/databricks-sdk-py?style=for-the-badge)<br/>
 DBRX is a mixture-of-experts (MoE) large language model trained from scratch by [DataBricks HuggingFace Space](https://huggingface.co/spaces/databricks/dbrx-instruct).
-
-
-
-
-     
+   
 </p>    
 
+## 2024 Recommended AI Tools 
 
-<h3>2024 Recommended AI Tools</h3>
-<ul>
-  <li><a href="https://platform.openai.com/playground">OpenAI Playground</a> - GPT-4-0125-preview AI vision, agents with tools and file upload ⭐⭐⭐</li>
+### [OpenAI Playground](https://platform.openai.com/playground) ⭐⭐⭐⭐⭐
+With the emerge of GPT-4-0125-preview AI vision, The playground currently leaves all competition behind while offering premium members agents with customizable tools based on natural language and file uploading to utilize as sources of initial information to the agents to complete their tasks with high chances of accuracy and capability. from browsing the web to posting on social media.
+
+### [LM Studio](href="https://lmstudio.ai/) ⭐⭐⭐
+LM Studio is a free UI for running any open-source LLM locally, similar to Ollama with a very comfortable user interface and support in multiple models which the platform recommends to the user based on his hardware specs (min RAM and GPU requirements at most cases). it only drawback is lack of support in endpoints and api's which makes it boxed to the models they decide users can add to the LM studio. 
+
+![demo2 9df5a0e5a9f1d72715e0](https://github.com/6rz6/AI-Directory-2024/assets/102882394/1ab51f36-888a-4725-96ab-afb88ff29487)
+
+
+
   <li><a href="https://gradio.app/">GradIO App</a> - Build and share ML prototypes easily! Create web apps with minimal lines of Python code.</li>
   <li><a href="https://www.grammarly.com/grammar-checker/">Grammarly Grammar Checker</a> - One of the best grammar checkers available online today, powered by machine learning algorithms.</li>
   <li><a href="https://chatbase.com/">ChatBase</a> - Collect user feedback and monitor conversations across all channels. Improve customer satisfaction and engagement.</li>
