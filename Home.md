@@ -9,7 +9,7 @@
 <b>These open source projects are valuable additions</b> to the growing landscape of tools and applications leveraging Large Language Models and the software infrastructure built ontop of the models. Join me and Explore their potential impact on AI development and programming practices. <b>Enjoy embracing the possibilities</b> these event horizon technologies offer both on the personal and corporate levels.
 <p>
 
-### [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) ⭐⭐⭐⭐⭐
+### [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter) - ⭐⭐⭐⭐⭐
 <div align="left"> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Stargazers" /> <img src="https://img.shields.io/github/contributors/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Contributors" /> <img src="https://img.shields.io/github/forks/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Forks" /></div>
 
 Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio. [Demo 💻 Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter)
