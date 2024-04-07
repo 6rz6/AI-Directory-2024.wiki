@@ -1,11 +1,11 @@
-<h2><a href="https://github.com/6rz6/RzWiki/wiki/%F0%9F%A4%96-Artificial-Intelligence-Directory-2023-updated-AI's">Artificial Intelligence Tools</a></h2>
+<h2><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">🤖 rzAI WIKI 2024 ‐ Top AI tools and projects Reviewed</a></h2>
 
-<h3>2024 Top Open Source AI Projects</h3>
+<h3>Top Open Source AI Projects</h3>
 
 <b>These open source projects are valuable additions to the growing landscape of tools and applications leveraging Large Language Models (LLMs). Join me and Explore their potential impact on AI development and programming practices, you will enjoy embracing the possibilities these event horizon technologies offer</b>
 <p>
 <ul>
-<li><b><a href="https://github.com/OpenInterpreter/open-interpreter">Open Interpreter</a></b> - Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively ⭐⭐⭐ </li><br/>
+<li><b><a href="https://github.com/OpenInterpreter/open-interpreter">Open Interpreter</a></b> - Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio ⭐⭐⭐⭐⭐</li><br/>
 
 <li><b><a href="https://github.com/joaomdmoura/crewAI">CrewAI</a></b> - CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks⭐⭐⭐ </li><br/>
 
