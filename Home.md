@@ -13,8 +13,12 @@
 <div align="left"> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Stargazers" /> <img src="https://img.shields.io/github/contributors/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Contributors" /> <img src="https://img.shields.io/github/forks/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Forks" /></div>
 
 
+[](https://github.com/6rz6/AI-Directory-2024/assets/102882394/b8140afe-c572-47f6-b0f2-2c3737a8e7d6)
 
-Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio. [Demo 💻 Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter) An interactive demo is also available on Google Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1WKmRXZgsErej2xUriKzxrEAXdxMSgWbb?usp=sharing)
+
+
+Open Interpreter is an AI i use daily, it acts as a personal Devop (if anything goes wrong with my computer), Assistant (manages my calander and social media including instant messengers), Programmer (incase i have a lot to do which can be automized), Accountant (has access to excels, emails and if i wanted i could also teach it to login to my bank app and overview my balance 🔥) Basically a Pilot which can control using vision everything on the screen and with a webcam all its surroundings, can control the mouse and keyboard imitating by learning everything I choose to teach it to perform using the computer or smart phone. That includes writing and running code to solve problems interactively.interactive demo[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1WKmRXZgsErej2xUriKzxrEAXdxMSgWbb?usp=sharing)
+Open interpreter supports any LLM API including OpenAI, Ollama, cpp.llama, LM studio, Antropic and more. [💻 Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter) 
 
 
 ### [CrewAI](https://github.com/joaomdmoura/crewAI) ⭐⭐⭐⭐⭐
@@ -22,11 +26,10 @@ Open Interpreter acts as your personal OS AI, performing any task including writ
 CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks - take a look at the [crewAI-mindmap-agents-inAction](https://github.com/6rz6/AI-Directory-2024/assets/102882394/046cda11-90c1-40f1-94f3-9c4ba6dda1b8). and is my most used layer 2 infrastructure of software developed on top of LLMs. fully supports all the LLM API's with V1 and API endpoint fully flexible and written in python [Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/) 
 
 
-
-
 ### [Ollama](https://github.com/ollama/ollama) ⭐⭐⭐⭐⭐
 ![](https://img.shields.io/github/stars/ollama/ollama?style=for-the-badge) ![](https://img.shields.io/github/contributors/ollama/ollama?style=for-the-badge) ![](https://img.shields.io/github/forks/ollama/ollama?style=for-the-badge)<br/>
-Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code. [Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/)
+Ollama is an infrastructure to locally deploy **any** open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and Typescript code. Supports all operating systems and built 1:1 in order to match OpenAI's API endpoints to make seamless switch between the most expensive & popular LLM to a free, fast and private model which can hold all the knowledge of human kind in your pocket stored on your phone. [Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/)
+
 
 ### [GTP-Engineer](https://github.com/gpt-engineer-org/gpt-engineer) ⭐⭐⭐⭐⭐
 ![](https://img.shields.io/github/stars/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/contributors/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/forks/gpt-engineer-org/gpt-engineer?style=for-the-badge)<br/>
@@ -58,7 +61,7 @@ Devika is an Agent'ic AI Software Engineer that understands high-level human ins
 
 ### [GPT Pilot](https://github.com/Pythagora-io/pythagora) ⭐⭐
 ![](https://img.shields.io/github/stars/Pythagora-io/pythagora?style=for-the-badge) ![](https://img.shields.io/github/contributors/Pythagora-io/pythagora?style=for-the-badge) ![](https://img.shields.io/github/forks/Pythagora-io/pythagora?style=for-the-badge)<br/>
-GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues. [Deployed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/)
+GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues. [Deployed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/) ![watch demo](https://www.youtube.com/watch?v=4g-1cPGK0GA)
 
 
 ### [DeepSeek Coder](https://github.com/deepseek-ai/DeepSeek-Coder) ⭐⭐
