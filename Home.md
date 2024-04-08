@@ -12,9 +12,7 @@
 ### [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter)⭐⭐⭐⭐⭐
 <div align="left"> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Stargazers" /> <img src="https://img.shields.io/github/contributors/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Contributors" /> <img src="https://img.shields.io/github/forks/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Forks" /></div>
 
-Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio. [Demo 💻 Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter)
-
-
+Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio. [Demo 💻 Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter) An interactive demo is also available on Google Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1WKmRXZgsErej2xUriKzxrEAXdxMSgWbb?usp=sharing)
 
 ### [CrewAI](https://github.com/joaomdmoura/crewAI) ⭐⭐⭐⭐⭐
 ![](https://img.shields.io/github/stars/joaomdmoura/crewAI?style=for-the-badge) ![](https://img.shields.io/github/contributors/joaomdmoura/crewAI?style=for-the-badge) ![](https://img.shields.io/github/forks/joaomdmoura/crewAI?style=for-the-badge)<br/>
@@ -28,23 +26,26 @@ Ollama is an infrastructure to locally deploy any open-source LLM with an AI-pow
 ![](https://img.shields.io/github/stars/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/contributors/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/forks/gpt-engineer-org/gpt-engineer?style=for-the-badge)<br/>
 GTP-Engineer lets you specify what you want it to build, the AI asks for clarification, and then builds it. This is one of the most capable AI code developers for 2024, I've personally contributed and in collaboration with the GPT Engineer's dedicated team and will continue improving this one of a kind outstanding project.
 
+https://github.com/gpt-engineer-org/gpt-engineer/assets/4467025/40d0a9a8-82d0-4432-9376-136df0d57c99
+
 
 ### [Open Devin](https://github.com/OpenDevin/OpenDevin) ⭐⭐⭐⭐
 ![](https://img.shields.io/github/stars/opendevin/opendevin?style=for-the-badge) ![](https://img.shields.io/github/contributors/opendevin/opendevin?style=for-the-badge) ![](https://img.shields.io/github/forks/opendevin/opendevin?style=for-the-badge)<br/>
-Open Devin is an open-source project aiming to replicate Devin, an autonomous AI software engineer capable of executing complex engineering tasks and collaborating actively with users on software development projects. [Watch Open Devin Deployed & Reviewed]
+Open Devin is an open-source project aiming to replicate Devin, an autonomous AI software engineer capable of executing complex engineering tasks and collaborating actively with users on software development projects. [Watch Open Devin Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/_edit#open-devin-demo)
 
-### Open Devin Demo 
+[Open Devin Demo Video](https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9)
 
-[Project Demo Video](https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9)
-
+ 
 
 ### [AutoGen Studio](https://github.com/microsoft/autogen) ⭐⭐⭐
 ![](https://img.shields.io/github/stars/microsoft/autogen?style=for-the-badge) ![](https://img.shields.io/github/contributors/microsoft/autogen?style=for-the-badge) ![](https://img.shields.io/github/forks/microsoft/autogen?style=for-the-badge)<br/>
-AutoGen is a framework for developing LLM applications using multiple agents that converse to solve tasks. AutoGen agents are customizable, conversable, and allow human participation.
+AutoGen is a framework for developing LLM applications using multiple agents that converse to solve tasks. AutoGen agents are customizable, convertible, and allow human participation.
 
 ### [Devika](https://github.com/stitionai/devika) ⭐⭐⭐
 ![](https://img.shields.io/github/stars/stitionai/devika?style=for-the-badge) ![](https://img.shields.io/github/contributors/stitionai/devika?style=for-the-badge) ![](https://img.shields.io/github/forks/stitionai/devika?style=for-the-badge)<br/>
-Devika is an Agent'ic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI.
+Devika is an Agent'ic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI. Devika can understand high-level human instructions, break them down into steps, research relevant information, and write code to achieve the given objective. Devika utilizes large language models, planning and reasoning algorithms, and web browsing abilities to intelligently develop software. Devika aims to revolutionize the way we build software by providing an AI pair programmer who can take on complex coding tasks with minimal human guidance. Whether you need to create a new feature, fix a bug, or develop an entire project from scratch, Devika is here to assist you.
+
+![Devika UI](https://github.com/6rz6/AI-Directory-2024/assets/102882394/7f06851d-c242-4807-9141-15af61f25f70) 
 
 
 ### [GPT Pilot](https://github.com/Pythagora-io/pythagora) ⭐⭐
