@@ -12,11 +12,17 @@
 ### [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter)⭐⭐⭐⭐⭐
 <div align="left"> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Stargazers" /> <img src="https://img.shields.io/github/contributors/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Contributors" /> <img src="https://img.shields.io/github/forks/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Forks" /></div>
 
+
+
 Open Interpreter acts as your personal OS AI, performing any task including writing and running code to solve problems interactively. Works with any LLM API including ChatGPT to Ollama & LM studio. [Demo 💻 Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter) An interactive demo is also available on Google Colab: [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1WKmRXZgsErej2xUriKzxrEAXdxMSgWbb?usp=sharing)
+
 
 ### [CrewAI](https://github.com/joaomdmoura/crewAI) ⭐⭐⭐⭐⭐
 ![](https://img.shields.io/github/stars/joaomdmoura/crewAI?style=for-the-badge) ![](https://img.shields.io/github/contributors/joaomdmoura/crewAI?style=for-the-badge) ![](https://img.shields.io/github/forks/joaomdmoura/crewAI?style=for-the-badge)<br/>
-CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks. and is my most used layer 2 infrastructure of software developed on top of LLMs. fully supports all the LLM API's with V1 and API endpoint fully flexible and written in python [Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/)
+CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks - take a look at the [crewAI-mindmap-agents-inAction](https://github.com/6rz6/AI-Directory-2024/assets/102882394/046cda11-90c1-40f1-94f3-9c4ba6dda1b8). and is my most used layer 2 infrastructure of software developed on top of LLMs. fully supports all the LLM API's with V1 and API endpoint fully flexible and written in python [Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/) 
+
+
+
 
 ### [Ollama](https://github.com/ollama/ollama) ⭐⭐⭐⭐⭐
 ![](https://img.shields.io/github/stars/ollama/ollama?style=for-the-badge) ![](https://img.shields.io/github/contributors/ollama/ollama?style=for-the-badge) ![](https://img.shields.io/github/forks/ollama/ollama?style=for-the-badge)<br/>
@@ -41,6 +47,8 @@ Open Devin is an open-source project aiming to replicate Devin, an autonomous AI
 ![](https://img.shields.io/github/stars/microsoft/autogen?style=for-the-badge) ![](https://img.shields.io/github/contributors/microsoft/autogen?style=for-the-badge) ![](https://img.shields.io/github/forks/microsoft/autogen?style=for-the-badge)<br/>
 AutoGen is a framework for developing LLM applications using multiple agents that converse to solve tasks. AutoGen agents are customizable, convertible, and allow human participation.
 
+![autogenstudio_home-cce78dc150d1bb0073620754df73d863](https://github.com/6rz6/AI-Directory-2024/assets/102882394/d8950594-489a-4e4e-947b-cf2dff47ef38)
+
 ### [Devika](https://github.com/stitionai/devika) ⭐⭐⭐
 ![](https://img.shields.io/github/stars/stitionai/devika?style=for-the-badge) ![](https://img.shields.io/github/contributors/stitionai/devika?style=for-the-badge) ![](https://img.shields.io/github/forks/stitionai/devika?style=for-the-badge)<br/>
 Devika is an Agent'ic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI. Devika can understand high-level human instructions, break them down into steps, research relevant information, and write code to achieve the given objective. Devika utilizes large language models, planning and reasoning algorithms, and web browsing abilities to intelligently develop software. Devika aims to revolutionize the way we build software by providing an AI pair programmer who can take on complex coding tasks with minimal human guidance. Whether you need to create a new feature, fix a bug, or develop an entire project from scratch, Devika is here to assist you.
@@ -52,9 +60,13 @@ Devika is an Agent'ic AI Software Engineer that understands high-level human ins
 ![](https://img.shields.io/github/stars/Pythagora-io/pythagora?style=for-the-badge) ![](https://img.shields.io/github/contributors/Pythagora-io/pythagora?style=for-the-badge) ![](https://img.shields.io/github/forks/Pythagora-io/pythagora?style=for-the-badge)<br/>
 GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues. [Deployed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/)
 
+
 ### [DeepSeek Coder](https://github.com/deepseek-ai/DeepSeek-Coder) ⭐⭐
 ![](https://img.shields.io/github/stars/deepseek-ai/DeepSeek-Coder?style=for-the-badge) ![](https://img.shields.io/github/contributors/deepseek-ai/DeepSeek-Coder?style=for-the-badge) ![](https://img.shields.io/github/forks/deepseek-ai/DeepSeek-Coder?style=for-the-badge)<br/>
 DeepSeek Coder is composed of code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.
+
+![completion_demo](https://github.com/6rz6/AI-Directory-2024/assets/102882394/3c7c4f86-299f-47a1-bb6b-5bebef0fe6ea)
+
 
 ### [Databricks](https://github.com/databricks/databricks-sdk-py) ⭐⭐ 
 ![](https://img.shields.io/github/stars/databricks/databricks-sdk-py?style=for-the-badge) ![](https://img.shields.io/github/contributors/databricks/databricks-sdk-py?style=for-the-badge) ![](https://img.shields.io/github/forks/databricks/databricks-sdk-py?style=for-the-badge)<br/>
