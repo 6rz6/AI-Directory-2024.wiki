@@ -38,14 +38,14 @@ Ollama is an infrastructure to locally deploy **any** open-source LLM with an AI
 ![](https://img.shields.io/github/stars/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/contributors/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/forks/gpt-engineer-org/gpt-engineer?style=for-the-badge)<br/>
 GTP-Engineer lets you specify what you want it to build, the AI asks for clarification, and then builds it. This is one of the most capable AI code developers for 2024, I've personally contributed and in collaboration with the GPT Engineer's dedicated team and will continue improving this one of a kind outstanding project.
 
-https://github.com/gpt-engineer-org/gpt-engineer/assets/4467025/40d0a9a8-82d0-4432-9376-136df0d57c99
+[GPT Engineer]https://github.com/gpt-engineer-org/gpt-engineer/assets/4467025/40d0a9a8-82d0-4432-9376-136df0d57c99
 
 
 ### [Open Devin](https://github.com/OpenDevin/OpenDevin) ⭐⭐⭐⭐
 ![](https://img.shields.io/github/stars/opendevin/opendevin?style=for-the-badge) ![](https://img.shields.io/github/contributors/opendevin/opendevin?style=for-the-badge) ![](https://img.shields.io/github/forks/opendevin/opendevin?style=for-the-badge)<br/>
 Open Devin is an open-source project aiming to replicate Devin, an autonomous AI software engineer capable of executing complex engineering tasks and collaborating actively with users on software development projects. [Watch Open Devin Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/_edit#open-devin-demo)
 
-![Open Devin Demo Video](https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9)
+[Open Devin Demo Video](https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9)
 
  
 
