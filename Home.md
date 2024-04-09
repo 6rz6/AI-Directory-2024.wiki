@@ -10,15 +10,17 @@
 <p>
 
 ### [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter)⭐⭐⭐⭐⭐
-<div align="left"> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Stargazers" /> <img src="https://img.shields.io/github/contributors/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Contributors" /> <img src="https://img.shields.io/github/forks/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Forks" /></div>
+<div align="left"> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Stargazers" /> <img src="https://img.shields.io/github/contributors/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Contributors" /> <img src="https://img.shields.io/github/forks/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Forks" />    <a href="https://colab.research.google.com/drive/1WKmRXZgsErej2xUriKzxrEAXdxMSgWbb?usp=sharing"><img src="https://colab.research.google.com/assets/colab-badge.svg" /></a></div>
 
 
 [](https://github.com/6rz6/AI-Directory-2024/assets/102882394/b8140afe-c572-47f6-b0f2-2c3737a8e7d6)
 
 
 
-Open Interpreter is an AI i use daily, it acts as a personal Devop (if anything goes wrong with my computer), Assistant (manages my calander and social media including instant messengers), Programmer (incase i have a lot to do which can be automized), Accountant (has access to excels, emails and if i wanted i could also teach it to login to my bank app and overview my balance 🔥) Basically a Pilot which can control using vision everything on the screen and with a webcam all its surroundings, can control the mouse and keyboard imitating by learning everything I choose to teach it to perform using the computer or smart phone. That includes writing and running code to solve problems interactively.interactive demo[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1WKmRXZgsErej2xUriKzxrEAXdxMSgWbb?usp=sharing)
-Open interpreter supports any LLM API including OpenAI, Ollama, cpp.llama, LM studio, Antropic and more. [💻 Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter) 
+Open Interpreter is an AI i use daily, it acts as a personal Devop (if anything goes wrong with my computer), Assistant (manages my calander and social media including instant messengers), Programmer (incase i have a lot to do which can be automized), Accountant (has access to excels, emails and if i wanted i could also teach it to login to my bank app and overview my balance 🔥) Basically a Pilot which can control using vision everything on the screen and with a webcam all its surroundings, can control the mouse and keyboard imitating by learning everything I choose to teach it to perform using the computer or smart phone. That includes writing and running code to solve problems interactively.
+Open interpreter supports multiple LLM APIs including OpenAI, Ollama, cpp.llama, LM studio, Antropic and more. [💻 Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI#open-interpreter) <br/>
+
+
 
 
 ### [CrewAI](https://github.com/joaomdmoura/crewAI) ⭐⭐⭐⭐⭐
