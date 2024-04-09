@@ -1,5 +1,5 @@
 <div style="line-height:20px">
-<h1><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">🤖 rzWIKI 2024 AI Directory</a></h1> 
+<h1><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/"> AI Directory 2024 rzWIKI 🤖</a></h1> 
 
 <h2><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">Top Artificial Intelligence Tools and projects Reviewed
 </a></h2>
@@ -38,8 +38,8 @@ Ollama is an infrastructure to locally deploy **any** open-source LLM with an AI
 ![](https://img.shields.io/github/stars/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/contributors/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/forks/gpt-engineer-org/gpt-engineer?style=for-the-badge)<br/>
 GTP-Engineer lets you specify what you want it to build, the AI asks for clarification, and then builds it. This is one of the most capable AI code developers for 2024, I've personally contributed and in collaboration with the GPT Engineer's dedicated team and will continue improving this one of a kind outstanding project.
 
-[GPT Engineer](https://github.com/gpt-engineer-org/gpt-engineer/assets/4467025/40d0a9a8-82d0-4432-9376-136df0d57c99)
 
+https://github-production-user-asset-6210df.s3.amazonaws.com/4467025/277039279-40d0a9a8-82d0-4432-9376-136df0d57c99.mov?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20240409%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20240409T204533Z&X-Amz-Expires=300&X-Amz-Signature=1fa408b1ba360fc151c265ec90ae166f113a2d060584563b42dae5d3705939c1&X-Amz-SignedHeaders=host&actor_id=102882394&key_id=0&repo_id=634224458
 
 ### [Open Devin](https://github.com/OpenDevin/OpenDevin) ⭐⭐⭐⭐
 ![](https://img.shields.io/github/stars/opendevin/opendevin?style=for-the-badge) ![](https://img.shields.io/github/contributors/opendevin/opendevin?style=for-the-badge) ![](https://img.shields.io/github/forks/opendevin/opendevin?style=for-the-badge)<br/>
