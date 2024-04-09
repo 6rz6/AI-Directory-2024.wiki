@@ -23,7 +23,7 @@ Open interpreter supports any LLM API including OpenAI, Ollama, cpp.llama, LM st
 
 ### [CrewAI](https://github.com/joaomdmoura/crewAI) ⭐⭐⭐⭐⭐
 ![](https://img.shields.io/github/stars/joaomdmoura/crewAI?style=for-the-badge) ![](https://img.shields.io/github/contributors/joaomdmoura/crewAI?style=for-the-badge) ![](https://img.shields.io/github/forks/joaomdmoura/crewAI?style=for-the-badge)<br/>
-CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks - take a look at the [crewAI-mindmap-agents-inAction](https://github.com/6rz6/AI-Directory-2024/assets/102882394/046cda11-90c1-40f1-94f3-9c4ba6dda1b8). and is my most used layer 2 infrastructure of software developed on top of LLMs. fully supports all the LLM API's with V1 and API endpoint fully flexible and written in python [Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/) 
+CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks - take a look at the agents in Action: [crewAI-mindmap](https://github.com/6rz6/AI-Directory-2024/assets/102882394/046cda11-90c1-40f1-94f3-9c4ba6dda1b8). CrewAI is my most used layer 2 infrastructure of software developed on top of LLMs. fully supports all the LLM API's with V1 and API endpoint fully flexible and written in python [Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/) 
 
 
 ### [Ollama](https://github.com/ollama/ollama) ⭐⭐⭐⭐⭐
