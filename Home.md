@@ -38,7 +38,7 @@ Ollama is an infrastructure to locally deploy **any** open-source LLM with an AI
 ![](https://img.shields.io/github/stars/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/contributors/gpt-engineer-org/gpt-engineer?style=for-the-badge) ![](https://img.shields.io/github/forks/gpt-engineer-org/gpt-engineer?style=for-the-badge)<br/>
 GTP-Engineer lets you specify what you want it to build, the AI asks for clarification, and then builds it. This is one of the most capable AI code developers for 2024, I've personally contributed and in collaboration with the GPT Engineer's dedicated team and will continue improving this one of a kind outstanding project.
 
-[GPT Engineer]https://github.com/gpt-engineer-org/gpt-engineer/assets/4467025/40d0a9a8-82d0-4432-9376-136df0d57c99
+[GPT Engineer](https://github.com/gpt-engineer-org/gpt-engineer/assets/4467025/40d0a9a8-82d0-4432-9376-136df0d57c99)
 
 
 ### [Open Devin](https://github.com/OpenDevin/OpenDevin) ⭐⭐⭐⭐
