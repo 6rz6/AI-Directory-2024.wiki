@@ -5,7 +5,7 @@
 ## AI Image Generators 2024 Tested (FREE) 
 
 
-### [DALL-e-3-XL-Lora-v2](https://huggingface.co/spaces/ehristoforu/dalle-3-xl-lora-v2) ⭐⭐⭐
+### [DALL-e-3-XL-Lora-v2](https://huggingface.co/spaces/ehristoforu/dalle-3-xl-lora-v2) ⭐⭐⭐⭐⭐
 <div>
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/58199976-24e5-4ace-b1c5-56efed9fcd03" width="250" height="250">
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/a1b8f4c6-d000-4d5d-a8e2-418eb37ee272" width="250" height="250">
@@ -26,8 +26,8 @@
 
 </div>
 
-### [Manju Dream Booth](https://huggingface.co/spaces/Manjushri/Manju-Dream-Booth-GPU) ⭐⭐⭐⭐ Multiple engines under one space
-
+### [Manju Dream Booth](https://huggingface.co/spaces/Manjushri/Manju-Dream-Booth-GPU) ⭐⭐⭐⭐ 
+Multiple engines under one space
 <div>
  <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/39bbc734-9395-4713-8464-2122c43161a8" width="250" height="250">
  <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/ed036249-3e67-4034-8e99-258ba43c2f82" width="250" height="250">
