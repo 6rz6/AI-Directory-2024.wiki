@@ -79,10 +79,10 @@ DBRX is a mixture-of-experts (MoE) large language model trained from scratch by 
 
 ## 2024 Recommended AI Tools 
 
-### [OpenAI Playground](https://platform.openai.com/playground) ⭐⭐⭐⭐⭐
+### [OpenAI Playground](https://platform.openai.com/playground) ⭐⭐⭐
 With the emerge of GPT-4-0125-preview AI vision, The playground currently leaves all competition behind while offering premium members agents with customizable tools based on natural language and file uploading to utilize as sources of initial information to the agents to complete their tasks with high chances of accuracy and capability. from browsing the web to posting on social media.
 
-### [LM Studio](href="https://lmstudio.ai/) ⭐⭐⭐
+### [LM Studio](href="https://lmstudio.ai/) ⭐⭐
 LM Studio is a free UI for running any open-source LLM locally, similar to Ollama with a very comfortable user interface and support in multiple models which the platform recommends to the user based on his hardware specs (min RAM and GPU requirements at most cases). it only drawback is lack of support in endpoints and api's which makes it boxed to the models they decide users can add to the LM studio. 
 
 ![demo2 9df5a0e5a9f1d72715e0](https://github.com/6rz6/AI-Directory-2024/assets/102882394/1ab51f36-888a-4725-96ab-afb88ff29487)
@@ -90,14 +90,14 @@ LM Studio is a free UI for running any open-source LLM locally, similar to Ollam
 ## Generative AI Reviews 2024 Open-source **Free ** Image and Video generators
 right click and open any image in a new page to see it in high detail
 
-### [DALL-e-3-XL-Lora-v2](https://huggingface.co/spaces/ehristoforu/dalle-3-xl-lora-v2) ⭐⭐⭐⭐⭐
+### [DALL-e-3-XL-Lora-v2](https://huggingface.co/spaces/ehristoforu/dalle-3-xl-lora-v2) ⭐⭐⭐
 <div>
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/58199976-24e5-4ace-b1c5-56efed9fcd03" width="250" height="250">
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/a1b8f4c6-d000-4d5d-a8e2-418eb37ee272" width="250" height="250">
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/5ee65eb4-1ef9-48f0-8aa5-c45a0a62a818" width="250" height="250">
 </div>
 
-### [Manju Dream Booth](https://huggingface.co/spaces/Manjushri/Manju-Dream-Booth-GPU)       ⭐⭐⭐⭐⭐
+### [Manju Dream Booth](https://huggingface.co/spaces/Manjushri/Manju-Dream-Booth-GPU)       ⭐⭐⭐
 
 <div>
  <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/39bbc734-9395-4713-8464-2122c43161a8" width="250" height="250">
@@ -105,7 +105,7 @@ right click and open any image in a new page to see it in high detail
  <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/4d26ef7c-ecfc-4e64-8a7f-a5aab909ad2c" width="250" height="250">
 </div>
 
-### [Juggernaut XL](https://huggingface.co/spaces/artificialguybr/JUGGERNAUT-XL-FREE-DEMO)    ⭐⭐⭐⭐⭐
+### [Juggernaut XL](https://huggingface.co/spaces/artificialguybr/JUGGERNAUT-XL-FREE-DEMO)    ⭐⭐
 <div>
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/9ba91bfc-9007-45f7-b98d-187f5134388c" width="250" height="250">
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/e529850b-0930-4460-bff7-b3c6202b6136" width="250" height="250">
