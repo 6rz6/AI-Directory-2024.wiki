@@ -10,7 +10,8 @@
 <p>
 
 ### [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter)⭐⭐⭐⭐⭐
-<div align="left"> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Stargazers" /> <img src="https://img.shields.io/github/contributors/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Contributors" /> <img src="https://img.shields.io/github/forks/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Forks" />    <a href="https://colab.research.google.com/drive/1WKmRXZgsErej2xUriKzxrEAXdxMSgWbb?usp=sharing"><img src="https://colab.research.google.com/assets/colab-badge.svg" /></a></div>
+<div align="left"> <img src="https://img.shields.io/github/stars/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Stargazers" /> <img src="https://img.shields.io/github/contributors/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Contributors" /> <img src="https://img.shields.io/github/forks/OpenInterpreter/open-interpreter?style=for-the-badge" alt="Forks" /> <a href="https://colab.research.google.com/drive/1WKmRXZgsErej2xUriKzxrEAXdxMSgWbb?usp=sharing"><img src="https://colab.research.google.com/assets/colab-badge.svg" /></a></div><br/>
+
 
 
 [](https://github.com/6rz6/AI-Directory-2024/assets/102882394/b8140afe-c572-47f6-b0f2-2c3737a8e7d6)
@@ -44,7 +45,7 @@ https://github.com/gpt-engineer-org/gpt-engineer/assets/4467025/40d0a9a8-82d0-44
 ![](https://img.shields.io/github/stars/opendevin/opendevin?style=for-the-badge) ![](https://img.shields.io/github/contributors/opendevin/opendevin?style=for-the-badge) ![](https://img.shields.io/github/forks/opendevin/opendevin?style=for-the-badge)<br/>
 Open Devin is an open-source project aiming to replicate Devin, an autonomous AI software engineer capable of executing complex engineering tasks and collaborating actively with users on software development projects. [Watch Open Devin Deployed & Reviewed](https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/_edit#open-devin-demo)
 
-[Open Devin Demo Video](https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9)
+![Open Devin Demo Video](https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9)
 
  
 
