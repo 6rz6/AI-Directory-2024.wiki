@@ -1,5 +1,5 @@
 <div style="line-height:20px">
-<h1><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/"> AI Directory 2024 rzWIKI 🤖</a></h1> 
+<h1><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/"> AI Directory 2024 🤖 rzWIKI</a></h1> 
 
 <h2><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">Top Artificial Intelligence Tools and projects Reviewed
 </a></h2>
@@ -91,8 +91,9 @@ LM Studio is a free UI for running any open-source LLM locally, similar to Ollam
 ![demo2 9df5a0e5a9f1d72715e0](https://github.com/6rz6/AI-Directory-2024/assets/102882394/1ab51f36-888a-4725-96ab-afb88ff29487)
 
 
-
+<ul>
   <li><a href="https://gradio.app/">GradIO App</a> - Build and share ML prototypes easily! Create web apps with minimal lines of Python code.</li>
+
   <li><a href="https://www.grammarly.com/grammar-checker/">Grammarly Grammar Checker</a> - One of the best grammar checkers available online today, powered by machine learning algorithms.</li>
   <li><a href="https://chatbase.com/">ChatBase</a> - Collect user feedback and monitor conversations across all channels. Improve customer satisfaction and engagement.</li>
   <li><a href="https://prodi.gy/">Prodigy</a> - An annotation interface powered by active learning. Help train NLP models efficiently.</li>
@@ -114,12 +115,31 @@ LM Studio is a free UI for running any open-source LLM locally, similar to Ollam
   <li><a href="https://github.com/allenai/parlai">ParlAI</a>: ParlAI is a framework for training and evaluating dialog agents in a variety of tasks such as chit-chat, question answering, conversation generation etc.</li>
 </ul>
 
-<h3>Graphical AI's Visual Generators</h3>
+## Generative AI's Open source Free Image and Video generators
 
-*     <a href="https://diffusionart.co/dreamlike-diffusion/">Dreamlike Diffusion</a> - Generates realistic photos using magic prompts ⭐⭐⭐⭐⭐
-*     <a href="https://diffusionart.co/conceptualizer/">Stable Diffusion</a> - Conceptualize Online Image Generation
-*     <a href="https://www.midjourney.com/app/">Midjourney Discord server</a> - dreamlike art generator ⭐⭐⭐⭐
-*     <a href="https://app.songr.ai/">songR</a> - Generates Songs with Vocals and lyrics ⭐⭐
+### [DALL-e-3-XL-Lora-v2](https://huggingface.co/spaces/ehristoforu/dalle-3-xl-lora-v2) ⭐⭐⭐⭐⭐
+<div>
+<img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/58199976-24e5-4ace-b1c5-56efed9fcd03" width="250" height="250">
+<img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/a1b8f4c6-d000-4d5d-a8e2-418eb37ee272" width="250" height="250">
+<img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/5ee65eb4-1ef9-48f0-8aa5-c45a0a62a818" width="250" height="250">
+</div>
+
+### [Manju Dream Booth](https://huggingface.co/spaces/Manjushri/Manju-Dream-Booth-GPU)       ⭐⭐⭐⭐⭐
+
+<div>
+ <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/39bbc734-9395-4713-8464-2122c43161a8" width="250" height="250">
+ <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/ed036249-3e67-4034-8e99-258ba43c2f82" width="250" height="250">
+ <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/4d26ef7c-ecfc-4e64-8a7f-a5aab909ad2c" width="250" height="250">
+</div>
+
+### [Juggernaut XL](https://huggingface.co/spaces/artificialguybr/JUGGERNAUT-XL-FREE-DEMO)    ⭐⭐⭐⭐⭐
+<div>
+<img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/9ba91bfc-9007-45f7-b98d-187f5134388c" width="250" height="250">
+<img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/e529850b-0930-4460-bff7-b3c6202b6136" width="250" height="250">
+<img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/36b59ea3-ac46-404a-a6b6-c2a6341767aa" width="250" height="250">
+</div>
+
+
 
 <h3>AI Tools Plugins and addons</h3>
 
