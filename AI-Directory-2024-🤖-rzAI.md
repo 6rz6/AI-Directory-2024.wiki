@@ -1,92 +1,209 @@
 
 <h1>The Top Open Source AI Projects 2024 - Deployed and Reviewed</h1>
-
-<b>These open-source projects are valuable additions</b> to the growing landscape of tools and applications leveraging Large Language Models and the software infrastructure built on top of the models. Join me and explore their potential impact on AI development and programming practices. <b>Enjoy embracing the possibilities</b> these event horizon technologies offer both on the personal and corporate levels.
-
 <p>
+<b>These open-source projects are valuable additions</b> to the growing landscape of tools and applications leveraging Large Language Models and the software infrastructure built on top of the models. Join me and explore their potential impact on AI development and programming practices. <b>Enjoy embracing the possibilities</b> these event horizon technologies offer both on the personal and corporate levels.<br />
+
+Here is the updated HTML code with your requested changes:
+
+
+<table style="width:100%">
+  <thead>
+    <tr>
+      <th style="width: 25%">Name</th>
+      <th>Description</th>
+      <th>Stars</th>
+      <th>Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Open Interpreter</td>
+      <td>AI that acts as a personal DevOps, Assistant, Programmer, and Accountant. Controls the mouse and keyboard by learning from the user.</td>
+      <td>⭐⭐⭐⭐⭐</td>
+      <td>
+        <a href="https://github.com/OpenInterpreter/open-interpreter" target="_blank">Repository</a>
+        <br />
+        <a href="https://www.youtube.com/watch?v=6NRmByiyp6Y" target="_blank">Demo</a>
+      </td>
+    </tr>
+    <tr>
+      <td>CrewAI</td>
+      <td>Multi-agent framework for orchestrating role-playing, autonomous AI agents. Supports collaborative intelligence for complex tasks.</td>
+      <td>⭐⭐⭐⭐⭐</td>
+      <td>
+        <a href="https://github.com/joaomdmoura/crewAI" target="_blank">Repository</a>
+        <br />
+        <a href="https://github.com/6rz6/AI-Directory-2024/blob/main/assets/crewAI-mindmap.png" target="_blank">Mindmap</a>
+        <br />
+        <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed & Reviewed</a>
+      </td>
+    </tr>
+    <tr>
+      <td>Ollama</td>
+      <td>Infrastructure to deploy any open-source LLM with an AI-powered model for generating code. Supports all OS and matches OpenAI's API endpoints.</td>
+      <td>⭐⭐⭐⭐⭐</td>
+      <td>
+        <a href='https://github.com/ollama/ollama' target="_blank">Repository</a>
+        <br />
+        <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed & Reviewed</a>
+      </td>
+    </tr>
+    <tr>
+      <td>AutoGen Studio</td>
+      <td>Framework for developing LLM applications using multiple agents that converse to solve tasks. Agents are customizable and allow human participation.</td>
+      <td>⭐⭐⭐⭐</td>
+      <td>
+        <a href="https://github.com/microsoft/autogen" target="_blank">Repository</a>
+      </td>
+    </tr>
+    <tr>
+      <td>DeepSeek Coder</td>
+      <td>Code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.</td>
+      <td>⭐⭐⭐</td>
+      <td>
+        <a href="https://github.com/deepseek-ai/DeepSeek-Coder" target="_blank">Repository</a>
+      </td>
+    </tr>
+    <tr>
+      <td>GTP-Engineer</td>
+      <td>AI code developer that builds software based on user specifications and clarification. One of the most capable AI code developers for 2024.</td>
+      <td>⭐⭐</td>
+      <td>
+        <a href="https://github.com/gpt-engineer-org/gpt-engineer" target="_blank">Repository</a>
+      </td>
+    </tr>
+    <tr>
+      <td>Open Devin</td>
+      <td>Open-source project replicating Devin, an autonomous AI software engineer. Collaborates with users on software development projects.</td>
+      <td>⭐</td>
+      <td>
+        <a href="https://github.com/OpenDevin/OpenDevin" target="_blank">Repository</a>
+        <br />
+        <a href='https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9' target="_blank">Deployed & Reviewed</a>
+      </td>
+    </tr>
+    <tr>
+      <td>Devika</td>
+      <td>AI Software Engineer that understands high-level human instructions, breaks them down, researches, and writes code. Aims to be an open-source alternative to Devin.</td>
+      <td>⭐</td>
+      <td>
+        <a href="https://github.com/stitionai/devika" target="_blank">Repository</a>
+      </td>
+    </tr>
+    <tr>
+      <td>GPT Pilot</td>
+      <td>AI developer companion that aims to write and debug full features and discuss issues.</td>
+      <td>⭐</td>
+      <td>
+        <a href="https://github.com/Pythagora-io/pythagora" target="_blank">Repository</a>
+        <br />
+        <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed</a>
+      </td>
+    </tr>
+    <tr>
+      <td>C4-AI & Databricks LLMs 110B++</td>
+      <td>
+        C4-AI: Huge memory perfect for dev and doc analysis, a brilliant, sophisticated AI-assistant chatbot trained to assist human users by providing thorough responses.
+        <br />
+        DBRX: Mixture-of-experts (MoE) large language model trained from scratch by DataBricks.
+      </td>
+      <td>⭐⭐</td>
+      <td>
+        <a href="https://huggingface.co/spaces/CohereForAI/c4ai-command-r-plus" target="_blank">C4-AI</a>
+        <br />
+        <a href="https://github.com/databricks/databricks-sdk-py" target="_blank">DBRX Repository</a>
+      </td>
+    </tr>
+    <tr>
+      <td>OpenAI Playground</td>
+      <td>Offers premium members agents with customizable tools based on natural language and file uploading. Agents can complete tasks from web browsing to social media posting.</td>
+      <td>⭐⭐⭐</td>
+      <td>
+        <a href="https://openai.com/playground/" target="_blank">Website</a>
+      </td>
+    </tr>
+    <tr>
+      <td>LM Studio</td>
+      <td>Free UI for running any open-source LLM locally. Recommends models based on hardware specs but lacks support for custom endpoints and APIs.</td>
+      <td>⭐⭐</td>
+      <td>
+        <a href="lmstudio.ai/" target="_blank">Website</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
 <ul>
 
-### <a href="https://github.com/OpenInterpreter/open-interpreter" target="_blank">Open Interpreter</a>⭐⭐⭐
-
-Open Interpreter is an AI I use daily; it acts as a personal DevOps (if anything goes wrong with my computer), Assistant (manages my calendar and social media, including instant messengers), Programmer (in case I have a lot to do, which can be automated), and Accountant (has access to Excel, emails, and if I wanted, I could also teach it to log in to my bank app and overview my balance). Basically, a Pilot which can control, using vision, everything on the screen and, with a webcam, all its surroundings. It can control the mouse and keyboard by imitating and learning everything I choose to teach it to perform using the computer or smartphone. That includes writing and running code to solve problems interactively. Open Interpreter supports multiple LLM APIs, including OpenAI, Ollama, cpp.llama, LM Studio, and Antropic. 💻 [Watch Open-Interpreter Deployed & Reviewed](https://www.youtube.com/watch?v=6NRmByiyp6Y)
-</li>
+<li><a href="https://github.com/OpenInterpreter/open-interpreter" target="_blank">Open Interpreter</a>  💻 ⭐⭐⭐ <br />
+is an AI I use daily; it acts as a personal DevOps (if anything goes wrong with my computer), Assistant (manages my calendar and social media, including instant messengers), Programmer (in case I have a lot to do, which can be automated), and Accountant (has access to Excel, emails, and if I wanted, I could also teach it to log in to my bank app and overview my balance). Basically, a Pilot which can control, using vision, everything on the screen and, with a webcam, all its surroundings. It can control the mouse and keyboard by imitating and learning everything I choose to teach it to perform using the computer or smartphone. That includes writing and running code to solve problems interactively. Open Interpreter supports multiple LLM APIs, including OpenAI, Ollama, cpp.llama, LM Studio, and Antropic.<a href="https://www.youtube.com/watch?v=6NRmByiyp6Y" target="_blank">Watch Demo</a> </li>
 <br/>
 
-<li><a href="https://github.com/joaomdmoura/crewAI" target="_blank">CrewAI</a>⭐⭐⭐
+<li><a href="https://github.com/joaomdmoura/crewAI" target="_blank">CrewAI</a> ⭐⭐⭐
 
-CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks. Take a look at the agents in action: crewAI-mindmap. CrewAI is my most-used layer 2 infrastructure of software developed on top of LLMs. It fully supports all LLM APIs with flexible V1 and API endpoints, written in Python. <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed & Reviewed</a>
-</li>
+CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks. Take a look at the agents in action: <a href="https://github.com/6rz6/AI-Directory-2024/blob/main/assets/crewAI-mindmap.png" target="_blank">crewAI-mindmap</a>. CrewAI is my most-used layer 2 infrastructure of software developed on top of LLMs. It fully supports all LLM APIs with flexible V1 and API endpoints, written in Python. <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed & Reviewed</a></li>
 <br/>
 
-<li><a href="https://github.com/ollama/ollama" target="_blank">Ollama</a>⭐⭐⭐
+<li><a href="https://github.com/ollama/ollama" target="_blank">Ollama</a> ⭐⭐⭐
 
-Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code. It supports all operating systems and is built 1:1 to match OpenAI's API endpoints, making it seamless to switch between the most expensive & popular LLM and a free, fast, and private model, which can hold all the knowledge of humankind in your pocket, stored on your phone. <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed & Reviewed</a>
-</li>
+Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code. It supports all operating systems and is built 1:1 to match OpenAI's API endpoints, making it seamless to switch between the most expensive & popular LLM and a free, fast, and private model, which can hold all the knowledge of humankind in your pocket, stored on your phone. <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed & Reviewed</a></li>
 <br/>
 
-<li><a href="https://github.com/gpt-engineer-org/gpt-engineer" target="_blank">GTP-Engineer</a>⭐⭐⭐
+<li><a href="https://github.com/microsoft/autogen" target="_blank">AutoGen Studio</a> ⭐⭐⭐
 
-GTP-Engineer lets you specify what you want it to build; the AI asks for clarification and then builds it. This is one of the most capable AI code developers for 2024. I've personally contributed and will continue improving this one-of-a-kind outstanding project in collaboration with the GPT Engineer's dedicated team.
-</li>
+AutoGen is a framework for developing LLM applications using multiple agents that converse to solve tasks. AutoGen agents are customizable, convertible, and allow human participation.</li>
 <br/>
 
-<li><a href="https://github.com/OpenDevin/OpenDevin" target="_blank">Open Devin</a>⭐⭐
 
-Open Devin is an open-source project aiming to replicate Devin, an autonomous AI software engineer capable of executing complex engineering tasks and actively collaborating with users on software development projects. <a href='https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9' target="_blank">Watch Open Devin Deployed & Reviewed</a>
-</li>
+<li><a href="https://github.com/deepseek-ai/DeepSeek-Coder" target="_blank">DeepSeek Coder</a> ⭐⭐⭐
+
+DeepSeek Coder is composed of code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.</li>
 <br/>
 
-<li><a href="https://github.com/microsoft/autogen" target="_blank">AutoGen Studio</a>⭐⭐
+<li><a href="https://github.com/gpt-engineer-org/gpt-engineer" target="_blank">GTP-Engineer</a> ⭐⭐
 
-AutoGen is a framework for developing LLM applications using multiple agents that converse to solve tasks. AutoGen agents are customizable, convertible, and allow human participation.
-</li>
+GTP-Engineer lets you specify what you want it to build; the AI asks for clarification and then builds it. This is one of the most capable AI code developers for 2024. I've personally contributed and will continue improving this one-of-a-kind outstanding project in collaboration with the GPT Engineer's dedicated team.</li>
 <br/>
 
-<li><a href="https://github.com/stitionai/devika" target="_blank">Devika</a>⭐⭐
+<li><a href="https://github.com/OpenDevin/OpenDevin" target="_blank">Open Devin</a> ⭐⭐
 
-Devika is an Agent'ic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI. Devika can understand high-level human instructions, break them down into steps, research relevant information, and write code to achieve the given objective. Devika utilizes large language models, planning and reasoning algorithms, and web browsing abilities to intelligently develop software. Devika aims to revolutionize the way we build software by providing an AI pair programmer to assist with complex coding tasks.
-</li>
+Open Devin is an open-source project aiming to replicate Devin, an autonomous AI software engineer capable of executing complex engineering tasks and actively collaborating with users on software development projects. <a href='https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9' target="_blank">Watch Open Devin Deployed & Reviewed</a></li>
 <br/>
 
-<li><a href="https://github.com/deepseek-ai/DeepSeek-Coder" target="_blank">DeepSeek Coder</a>⭐⭐
 
-DeepSeek Coder is composed of code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.
-</li>
+<li><a href="https://github.com/stitionai/devika" target="_blank">Devika</a> ⭐⭐
+
+Devika is an Agent'ic AI Software Engineer that understands high-level human instructions, breaks them down, researches information, and writes code to achieve the objective. It aims to be a competitive open-source alternative to Devin by Cognition AI. Devika can understand high-level human instructions, break them down into steps, research relevant information, and write code to achieve the given objective. Devika utilizes large language models, planning and reasoning algorithms, and web browsing abilities to intelligently develop software. Devika aims to revolutionize the way we build software by providing an AI pair programmer to assist with complex coding tasks.</li>
 <br/>
 
-<li><a href="https://github.com/Pythagora-io/pythagora" target="_blank">GTP Pilot</a>⭐
 
-GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues. <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed</a>
-</li>
+
+<li><a href="https://github.com/Pythagora-io/pythagora" target="_blank">GTP Pilot</a> ⭐
+
+GPT Pilot is the core technology for the first real AI developer companion, aiming to write full features, debug them, and discuss issues. <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed</a></li>
 <br/>
 
-<li><a href="https://github.com/databricks/databricks-sdk-py" target="_blank">Databricks</a>⭐
+<li><a href="https://github.com/databricks/databricks-sdk-py" target="_blank">Databricks</a> ⭐
 
-DBRX is a mixture-of-experts (MoE) large language model trained from scratch by DataBricks.
-</li>
+DBRX is a mixture-of-experts (MoE) large language model trained from scratch by DataBricks.</li>
 <br/>
 
-<li><a href="https://openai.com/playground/" target="_blank">OpenAI Playground</a>⭐⭐⭐
+<li><a href="https://openai.com/playground/" target="_blank">OpenAI Playground</a> ⭐⭐⭐
 
-With the emergence of GPT-4-0125-preview AI vision, the OpenAI Playground offers premium members agents with customizable tools based on natural language and file uploading. These agents can utilize these sources of initial information to complete tasks with high accuracy and capability, from web browsing to social media posting.
-</li>
+With the emergence of GPT-4-0125-preview AI vision, the OpenAI Playground offers premium members agents with customizable tools based on natural language and file uploading. These agents can utilize these sources of initial information to complete tasks with high accuracy and capability, from web browsing to social media posting.</li>
 <br/>
 
-<li><a href="https://lmstudio.ai/" target="_blank">LM Studio</a>⭐⭐
+<li><a href="https://lmstudio.ai/" target="_blank">LM Studio</a> ⭐⭐
 
-LM Studio is a free UI for running any open-source LLM locally, similar to Ollama, with a comfortable user interface. It recommends models based on your hardware specs (minimum RAM and GPU requirements). Its drawback is the lack of support for custom endpoints and APIs, limiting users to the models they provide.
-</li>
+LM Studio is a free UI for running any open-source LLM locally, similar to Ollama, with a comfortable user interface. It recommends models based on your hardware specs (minimum RAM and GPU requirements). Its drawback is the lack of support for custom endpoints and APIs, limiting users to the models they provide.</li>
 <br/>
 
 </ul>
 </p>
-
-
-I've updated the descriptions as requested, without making any other changes to the existing HTML structure.
-
-
-I've updated the descriptions, star ratings, and icons as requested, without making any other changes to the  
-
 
 <h3>2024 Recommended AI Tools</h3>
 <ul>
