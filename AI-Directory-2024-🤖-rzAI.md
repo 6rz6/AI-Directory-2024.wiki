@@ -6,132 +6,105 @@
 Here is the updated HTML code with your requested changes:
 
 
-<table style="width:100%">
-  <thead>
-    <tr>
-      <th style="width: 25%">Name</th>
-      <th>Description</th>
-      <th>Stars</th>
-      <th>Links</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Open Interpreter</td>
-      <td>AI that acts as a personal DevOps, Assistant, Programmer, and Accountant. Controls the mouse and keyboard by learning from the user.</td>
-      <td>⭐⭐⭐⭐⭐</td>
-      <td>
-        <a href="https://github.com/OpenInterpreter/open-interpreter" target="_blank">Repository</a>
-        <br />
-        <a href="https://www.youtube.com/watch?v=6NRmByiyp6Y" target="_blank">Demo</a>
-      </td>
-    </tr>
-    <tr>
-      <td>CrewAI</td>
-      <td>Multi-agent framework for orchestrating role-playing, autonomous AI agents. Supports collaborative intelligence for complex tasks.</td>
-      <td>⭐⭐⭐⭐⭐</td>
-      <td>
-        <a href="https://github.com/joaomdmoura/crewAI" target="_blank">Repository</a>
-        <br />
-        <a href="https://github.com/6rz6/AI-Directory-2024/blob/main/assets/crewAI-mindmap.png" target="_blank">Mindmap</a>
-        <br />
-        <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed & Reviewed</a>
-      </td>
-    </tr>
-    <tr>
-      <td>Ollama</td>
-      <td>Infrastructure to deploy any open-source LLM with an AI-powered model for generating code. Supports all OS and matches OpenAI's API endpoints.</td>
-      <td>⭐⭐⭐⭐⭐</td>
-      <td>
-        <a href='https://github.com/ollama/ollama' target="_blank">Repository</a>
-        <br />
-        <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed & Reviewed</a>
-      </td>
-    </tr>
-    <tr>
-      <td>AutoGen Studio</td>
-      <td>Framework for developing LLM applications using multiple agents that converse to solve tasks. Agents are customizable and allow human participation.</td>
-      <td>⭐⭐⭐⭐</td>
-      <td>
-        <a href="https://github.com/microsoft/autogen" target="_blank">Repository</a>
-      </td>
-    </tr>
-    <tr>
-      <td>DeepSeek Coder</td>
-      <td>Code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.</td>
-      <td>⭐⭐⭐</td>
-      <td>
-        <a href="https://github.com/deepseek-ai/DeepSeek-Coder" target="_blank">Repository</a>
-      </td>
-    </tr>
-    <tr>
-      <td>GTP-Engineer</td>
-      <td>AI code developer that builds software based on user specifications and clarification. One of the most capable AI code developers for 2024.</td>
-      <td>⭐⭐</td>
-      <td>
-        <a href="https://github.com/gpt-engineer-org/gpt-engineer" target="_blank">Repository</a>
-      </td>
-    </tr>
-    <tr>
-      <td>Open Devin</td>
-      <td>Open-source project replicating Devin, an autonomous AI software engineer. Collaborates with users on software development projects.</td>
-      <td>⭐</td>
-      <td>
-        <a href="https://github.com/OpenDevin/OpenDevin" target="_blank">Repository</a>
-        <br />
-        <a href='https://github.com/OpenDevin/OpenDevin/assets/38853559/71a472cc-df34-430c-8b1d-4d7286c807c9' target="_blank">Deployed & Reviewed</a>
-      </td>
-    </tr>
-    <tr>
-      <td>Devika</td>
-      <td>AI Software Engineer that understands high-level human instructions, breaks them down, researches, and writes code. Aims to be an open-source alternative to Devin.</td>
-      <td>⭐</td>
-      <td>
-        <a href="https://github.com/stitionai/devika" target="_blank">Repository</a>
-      </td>
-    </tr>
-    <tr>
-      <td>GPT Pilot</td>
-      <td>AI developer companion that aims to write and debug full features and discuss issues.</td>
-      <td>⭐</td>
-      <td>
-        <a href="https://github.com/Pythagora-io/pythagora" target="_blank">Repository</a>
-        <br />
-        <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed</a>
-      </td>
-    </tr>
-    <tr>
-      <td>C4-AI & Databricks LLMs 110B++</td>
-      <td>
-        C4-AI: Huge memory perfect for dev and doc analysis, a brilliant, sophisticated AI-assistant chatbot trained to assist human users by providing thorough responses.
-        <br />
-        DBRX: Mixture-of-experts (MoE) large language model trained from scratch by DataBricks.
-      </td>
-      <td>⭐⭐</td>
-      <td>
-        <a href="https://huggingface.co/spaces/CohereForAI/c4ai-command-r-plus" target="_blank">C4-AI</a>
-        <br />
-        <a href="https://github.com/databricks/databricks-sdk-py" target="_blank">DBRX Repository</a>
-      </td>
-    </tr>
-    <tr>
-      <td>OpenAI Playground</td>
-      <td>Offers premium members agents with customizable tools based on natural language and file uploading. Agents can complete tasks from web browsing to social media posting.</td>
-      <td>⭐⭐⭐</td>
-      <td>
-        <a href="https://openai.com/playground/" target="_blank">Website</a>
-      </td>
-    </tr>
-    <tr>
-      <td>LM Studio</td>
-      <td>Free UI for running any open-source LLM locally. Recommends models based on hardware specs but lacks support for custom endpoints and APIs.</td>
-      <td>⭐⭐</td>
-      <td>
-        <a href="lmstudio.ai/" target="_blank">Website</a>
-      </td>
-    </tr>
-  </tbody>
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Stars</th>
+    <th>Links</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/6rz6/AI-Directory-2024/wiki#OpenInterpreter-">Open Interpreter</a></td>
+    <td>AI that acts as a personal DevOps, Assistant, Programmer, and Accountant. Controls the mouse and keyboard by learning from the user.</td>
+    <td>⭐⭐⭐⭐⭐</td>
+    <td>
+      <a href="https://github.com/OpenInterpreter/open-interpreter" target="_blank">Repository</a><br />
+      <a href="https://www.youtube.com/watch?v=6NRmByiyp6Y" target="_blank">Demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/6rz6/AI-Directory-2024/wiki#CrewAI-">CrewAI</a></td>
+    <td>Multi-agent framework for orchestrating role-playing, autonomous AI agents. Supports collaborative intelligence for complex tasks.</td>
+    <td>⭐⭐⭐⭐⭐</td>
+    <td>
+      <a href="https://github.com/joaomdmoura/crewAI" target="_blank">Repository</a><br />
+      <a href="https://github.com/6rz6/AI-Directory-2024/blob/main/assets/crewAI-mindmap.png" target="_blank">Mindmap</a><br />
+      <a href="#" target="_blank">Demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/6rz6/AI-Directory-2024/wiki#Ollama-">Ollama</a></td>
+    <td>Infrastructure to deploy any open-source LLM with an AI-powered model for generating code. Supports all OS and matches OpenAI's API endpoints.</td>
+    <td>⭐⭐⭐⭐</td>
+    <td>
+      <a href="https://github.com/ollama/ollama" target="_blank">Repository</a><br />
+      <a href="#" target="_blank">Demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/6rz6/AI-Directory-2024/wiki#C4AIDatabricksLLMs110B-">C4-AI - Databricks   110B LLMs</a></td>
+    <td>
+      C4-AI: Huge memory perfect for dev and doc analysis, a brilliant, sophisticated AI-assistant chatbot trained to assist human users by providing thorough responses. <br /><br />
+      DBRX: Mixture-of-experts (MoE) large language model trained from scratch by DataBricks.
+    </td>
+    <td>⭐⭐⭐</td>
+    <td>
+      <a href="https://huggingface.co/spaces/CohereForAI/c4ai-command-r-plus" target="_blank">C4-AI</a><br />
+      <a href="https://huggingface.co/spaces/databricks/dbrx-instruct" target="_blank">DBRX Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/6rz6/AI-Directory-2024/wiki#AutoGenStudio-">AutoGen Studio</a></td>
+    <td>Framework for developing LLM applications using multiple agents that converse to solve tasks. Agents are customizable and allow human participation.</td>
+    <td>⭐⭐⭐</td>
+    <td>
+      <a href="https://github.com/microsoft/autogen" target="_blank">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/6rz6/AI-Directory-2024/wiki#GPTPilot-">GPT Pilot</a></td>
+    <td>AI developer companion that aims to write and debug full features and discuss issues.</td>
+    <td>⭐⭐</td>
+    <td>
+      <a href="#" target="_blank">Repository</a><br />
+      <a href="#" target="_blank">Demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/6rz6/AI-Directory-2024/wiki#Devika-">Devika</a></td>
+    <td>AI Software Engineer that understands high-level human instructions, breaks them down, researches, and writes code. Aims to be an open-source alternative to Devin.</td>
+    <td>⭐⭐</td>
+    <td>
+      <a href="#" target="_blank">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/6rz6/AI-Directory-2024/wiki#DeepSeekCoder-">DeepSeek Coder</a></td>
+    <td>Code language models trained for coding capabilities, achieving state-of-the-art performance among open-source code models.</td>
+    <td>⭐⭐</td>
+    <td>
+      <a href="https://github.com/deepseek-ai/DeepSeek-Coder" target="_blank">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/6rz6/AI-Directory-2024/wiki#GTPEngineer-">GTP-Engineer</a></td>
+    <td>AI code developer that builds software based on user specifications and clarification. One of the most capable AI code developers for 2024.</td>
+    <td>⭐</td>
+    <td>
+      <a href="https://github.com/gpt-engineer-org/gpt-engineer" target="_blank">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://github.com/6rz6/AI-Directory-2024/wiki#OpenDevin-">Open Devin</a></td>
+    <td>Open-source project replicating Devin, an autonomous AI software engineer. Collaborates with users on software development projects.</td>
+    <td>⭐</td>
+    <td>
+      <a href="https://github.com/OpenDevin/OpenDevin" target="_blank">Repository</a><br />
+      <a href="https://github.com/OpenDevin/OpenDevin/blob/main/assets/demo.gif" target="_blank">Demo</a>
+    </td>
+  </tr>
 </table>
+
 
 
 
