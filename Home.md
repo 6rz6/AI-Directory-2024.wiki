@@ -95,17 +95,18 @@ With the emerge of GPT-4-0125-preview AI vision, The playground currently leaves
 
 
 
-## Generative AI Reviews 2024 Open-source **Free ** Image and Video generators
-right click and open any image in a new page to see it in high detail
+## Generative AI Reviews 2024 Open-source 
 
-### [DALL-e-3-XL-Lora-v2](https://huggingface.co/spaces/ehristoforu/dalle-3-xl-lora-v2) ⭐⭐⭐
+[Gallery and Demo](https://github.com/6rz6/AI-Directory-2024/wiki/Generative-AI-Directory-2024-%F0%9F%A4%96-rzAI#dall-e-3-xl-lora-v2-)
+
+### [DALL-e-3-XL-Lora-v2](https://huggingface.co/spaces/ehristoforu/dalle-3-xl-lora-v2)   ⭐⭐⭐
 <div>
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/58199976-24e5-4ace-b1c5-56efed9fcd03" width="250" height="250">
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/a1b8f4c6-d000-4d5d-a8e2-418eb37ee272" width="250" height="250">
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/5ee65eb4-1ef9-48f0-8aa5-c45a0a62a818" width="250" height="250">
 </div>
 
-### [Manju Dream Booth](https://huggingface.co/spaces/Manjushri/Manju-Dream-Booth-GPU)       ⭐⭐⭐
+### [Manju Dream Booth](https://huggingface.co/spaces/Manjushri/Manju-Dream-Booth-GPU)    ⭐⭐⭐
 
 <div>
  <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/39bbc734-9395-4713-8464-2122c43161a8" width="250" height="250">
@@ -113,7 +114,7 @@ right click and open any image in a new page to see it in high detail
  <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/4d26ef7c-ecfc-4e64-8a7f-a5aab909ad2c" width="250" height="250">
 </div>
 
-### [Juggernaut XL](https://huggingface.co/spaces/artificialguybr/JUGGERNAUT-XL-FREE-DEMO)    ⭐⭐
+### [Juggernaut XL](https://huggingface.co/spaces/artificialguybr/JUGGERNAUT-XL-FREE-DEMO) ⭐⭐⭐
 <div>
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/9ba91bfc-9007-45f7-b98d-187f5134388c" width="250" height="250">
 <img src="https://github.com/6rz6/AI-Directory-2024/assets/102882394/e529850b-0930-4460-bff7-b3c6202b6136" width="250" height="250">
