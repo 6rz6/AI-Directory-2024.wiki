@@ -102,7 +102,7 @@
   </tr>
 </table>
 
-<div align="center"><h3>Generative AI Video / Images / Voice and Music</h3></div>
+<div align="left"><h3>Generative AI Video / Images / Voice and Music</h3></div>
 
 *     <a href="https://diffusionart.co/dreamlike-diffusion/">Dreamlike Diffusion</a> - Generates realistic photos using magic prompts ⭐⭐⭐⭐⭐
 
