@@ -98,6 +98,16 @@
     </td>
   </tr>
 </table>
+<br/>
+<br/>
+<h3>Generative AI Reviews 2024 Open-source **Free ** Image and Video generators</h3>
+
+* <a href="https://huggingface.co/spaces/ehristoforu/dalle-3-xl-lora-v2">DALL-e-3-XL-Lora-v2</a> ⭐⭐⭐
+
+* <a href="https://huggingface.co/spaces/Manjushri/Manju-Dream-Booth-GPU>Manju Dream Booth</a>       ⭐⭐⭐
+
+* <a href="https://huggingface.co/spaces/artificialguybr/JUGGERNAUT-XL-FREE-DEMO">Juggernaut XL</a>    ⭐⭐
+
 
 <div align="left"><h3>Generative AI Video / Images / Voice and Music</h3></div>
 
