@@ -5,7 +5,6 @@
 </a></h2>
 
 
-
 <h3>Top Open Source AI Projects</h3>
 
 <b>These open source projects are valuable additions</b> to the growing landscape of tools and applications leveraging Large Language Models and the software infrastructure built ontop of the models. Join me and Explore their potential impact on AI development and programming practices. <b>Enjoy embracing the possibilities</b> these event horizon technologies offer both on the personal and corporate levels.
