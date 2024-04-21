@@ -1,10 +1,10 @@
 
 <h1>The Top Open Source AI Projects 2024 - Deployed and Reviewed</h1>
 <p>
-<b>These open-source projects are valuable additions</b> to the growing landscape of tools and applications leveraging Large Language Models and the software infrastructure built on top of the models. Join me and explore their potential impact on AI development and programming practices. <b>Enjoy embracing the possibilities</b> these event horizon technologies offer both on the personal and corporate levels.<br />
+<b>These open-source projects are valuable additions</b> to the growing landscape of tools and applications leveraging Large Language Models and the software infrastructure built on top of the models. Join me and explore their potential impact on AI development and programming practices. <b>Enjoy embracing the possibilities</b> these event horizon technologies offer both on the personal and corporate levels.<br /><br />
 
-Here is the updated HTML code with your requested changes:
-
+<div align="center">
+<h2>The Top Open Source AI Projects 2024 - Deployed and Reviewed</h2><br/></div>
 
 <table>
   <tr>
@@ -105,17 +105,13 @@ Here is the updated HTML code with your requested changes:
   </tr>
 </table>
 
-
-
-
-
+<h2>The Top AI Projects 2024 - Deployed and Reviewed</h2>
 
 <ul>
-
-<li><a href="https://github.com/OpenInterpreter/open-interpreter" target="_blank">Open Interpreter</a>  💻 ⭐⭐⭐ <br />
-is an AI I use daily; it acts as a personal DevOps (if anything goes wrong with my computer), Assistant (manages my calendar and social media, including instant messengers), Programmer (in case I have a lot to do, which can be automated), and Accountant (has access to Excel, emails, and if I wanted, I could also teach it to log in to my bank app and overview my balance). Basically, a Pilot which can control, using vision, everything on the screen and, with a webcam, all its surroundings. It can control the mouse and keyboard by imitating and learning everything I choose to teach it to perform using the computer or smartphone. That includes writing and running code to solve problems interactively. Open Interpreter supports multiple LLM APIs, including OpenAI, Ollama, cpp.llama, LM Studio, and Antropic.<a href="https://www.youtube.com/watch?v=6NRmByiyp6Y" target="_blank">Watch Demo</a> </li>
 <br/>
-
+<li><a href="https://github.com/OpenInterpreter/open-interpreter" target="_blank">Open Interpreter</a>  💻 ⭐⭐⭐ <br /><br/>
+is an AI I use daily; it acts as a personal DevOps (if anything goes wrong with my computer), Assistant (manages my calendar and social media, including instant messengers), Programmer (in case I have a lot to do, which can be automated), and Accountant (has access to Excel, emails, and if I wanted, I could also teach it to log in to my bank app and overview my balance). Basically, a Pilot which can control, using vision, everything on the screen and, with a webcam, all its surroundings. It can control the mouse and keyboard by imitating and learning everything I choose to teach it to perform using the computer or smartphone. That includes writing and running code to solve problems interactively. Open Interpreter supports multiple LLM APIs, including OpenAI, Ollama, cpp.llama, LM Studio + more<a href="https://www.youtube.com/watch?v=6NRmByiyp6Y" target="_blank">Demo</a></li>
+<br/>
 <li><a href="https://github.com/joaomdmoura/crewAI" target="_blank">CrewAI</a> ⭐⭐⭐
 
 CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playing, autonomous AI agents. It fosters collaborative intelligence, empowering agents to work together on complex tasks. Take a look at the agents in action: <a href="https://github.com/6rz6/AI-Directory-2024/blob/main/assets/crewAI-mindmap.png" target="_blank">crewAI-mindmap</a>. CrewAI is my most-used layer 2 infrastructure of software developed on top of LLMs. It fully supports all LLM APIs with flexible V1 and API endpoints, written in Python. <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed & Reviewed</a></li>
@@ -124,8 +120,8 @@ CrewAI is a state-of-the-art multi-agent framework for orchestrating role-playin
 <li><a href="https://github.com/ollama/ollama" target="_blank">Ollama</a> ⭐⭐⭐
 
 Ollama is an infrastructure to locally deploy any open-source LLM with an AI-powered natural language model capable of generating Python, JavaScript, and TypeScript code. It supports all operating systems and is built 1:1 to match OpenAI's API endpoints, making it seamless to switch between the most expensive & popular LLM and a free, fast, and private model, which can hold all the knowledge of humankind in your pocket, stored on your phone. <a href='https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/' target="_blank">Deployed & Reviewed</a></li>
-<br/>
 
+<br/>
 <li><a href="https://github.com/microsoft/autogen" target="_blank">AutoGen Studio</a> ⭐⭐⭐
 
 AutoGen is a framework for developing LLM applications using multiple agents that converse to solve tasks. AutoGen agents are customizable, convertible, and allow human participation.</li>
@@ -165,6 +161,13 @@ GPT Pilot is the core technology for the first real AI developer companion, aimi
 DBRX is a mixture-of-experts (MoE) large language model trained from scratch by DataBricks.</li>
 <br/>
 
+
+
+</ul>
+</p>
+
+<h3>2024 Recommended AI Tools</h3>
+<ul>
 <li><a href="https://openai.com/playground/" target="_blank">OpenAI Playground</a> ⭐⭐⭐
 
 With the emergence of GPT-4-0125-preview AI vision, the OpenAI Playground offers premium members agents with customizable tools based on natural language and file uploading. These agents can utilize these sources of initial information to complete tasks with high accuracy and capability, from web browsing to social media posting.</li>
@@ -174,13 +177,6 @@ With the emergence of GPT-4-0125-preview AI vision, the OpenAI Playground offers
 
 LM Studio is a free UI for running any open-source LLM locally, similar to Ollama, with a comfortable user interface. It recommends models based on your hardware specs (minimum RAM and GPU requirements). Its drawback is the lack of support for custom endpoints and APIs, limiting users to the models they provide.</li>
 <br/>
-
-</ul>
-</p>
-
-<h3>2024 Recommended AI Tools</h3>
-<ul>
-  <li><a href="https://platform.openai.com/playground">OpenAI Playground</a> - GPT-4-0125-preview AI vision, agents with tools and file upload ⭐⭐⭐</li>
   <li><a href="https://gradio.app/">GradIO App</a> - Build and share ML prototypes easily! Create web apps with minimal lines of Python code.</li>
   <li><a href="https://www.grammarly.com/grammar-checker/">Grammarly Grammar Checker</a> - One of the best grammar checkers available online today, powered by machine learning algorithms.</li>
   <li><a href="https://chatbase.com/">ChatBase</a> - Collect user feedback and monitor conversations across all channels. Improve customer satisfaction and engagement.</li>
