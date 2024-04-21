@@ -63,7 +63,7 @@ Devika is an Agent'ic AI Software Engineer that understands high-level human ins
 
 ![Devika UI](https://github.com/6rz6/AI-Directory-2024/assets/102882394/7f06851d-c242-4807-9141-15af61f25f70) 
 
-### [C4-AI Command-r-Plus 110B Params] ⭐⭐⭐
+### C4-AI Command-r-Plus 110B Params ⭐⭐⭐
 ![](https://img.shields.io/github/stars/databricks/databricks-sdk-py?style=for-the-badge) ![](https://img.shields.io/github/contributors/databricks/databricks-sdk-py?style=for-the-badge) ![](https://img.shields.io/github/forks/databricks/databricks-sdk-py?style=for-the-badge)
 [C4-AI HuggingFace Space](https://huggingface.co/spaces/CohereForAI/c4ai-command-r-plus) Huge memory perfect for dev and doc analysis, a brilliant, sophisticated AI-assistant chatbot trained to assist human users by providing thorough responses. 
 ![image](https://github.com/6rz6/AI-Directory-2024/assets/102882394/346b1df8-7ce6-4fcf-b342-fea70e79f6ae)
