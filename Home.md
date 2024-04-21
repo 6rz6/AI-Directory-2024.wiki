@@ -93,7 +93,10 @@ Open Devin is an open-source project aiming to replicate Devin, an autonomous AI
 ### [OpenAI Playground](https://platform.openai.com/playground) ⭐⭐⭐
 With the emerge of GPT-4-0125-preview AI vision, The playground currently leaves all competition behind while offering premium members agents with customizable tools based on natural language and file uploading to utilize as sources of initial information to the agents to complete their tasks with high chances of accuracy and capability. from browsing the web to posting on social media.
 
+### [LM Studio](https://lmstudio.ai) ⭐⭐⭐
 
+LM Studio is a free UI for running any open-source LLM locally, similar to Ollama, with a comfortable user interface. It recommends models based on your hardware specs (minimum RAM and GPU requirements). Its drawback is the lack of support for custom endpoints and APIs, limiting users to the models they provide.</li>
+<br/>
 
 ## Generative AI Reviews 2024 Open-source 
 
