@@ -1,7 +1,7 @@
 <div style="line-height:20px">
-<h1><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/"> AI Directory 2024 🤖 rzWIKI</a></h1> 
+<h1><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/"> AI Directory 2024</a></h1> 
 
-<h2><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">Top Artificial Intelligence Tools and projects Reviewed
+<h2><a href="https://github.com/6rz6/AI-Directory-2024/wiki/AI-Directory-2024-%F0%9F%A4%96-rzAI/">Top Artificial Intelligence Tools & projects Reviewed
 </a></h2>
 
 
